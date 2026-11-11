@@ -17,7 +17,7 @@ if (-not $isAdmin) {
 
 $tools = @(
     @{ Name = 'JournalTrace';           Url = 'https://github.com/duvosh/JournalTraceRust/releases/download/v2.5.0/JournalTrace.exe' }
-    @{ Name = 'JournalScanner';         Url = 'https://github.com/duvosh/JournalScanner/releases/download/v2.0.4/JournalScanner.exe' }
+    @{ Name = 'JournalScanner';         Url = 'https://github.com/duvosh/JournalScanner/releases/download/v2.0.7/JournalScanner.exe' }
     @{ Name = 'Everything';             Url = 'https://www.voidtools.com/Everything-1.4.1.1032.x86-Setup.exe' }
     @{ Name = 'SystemInformer';         Url = 'https://github.com/winsiderss/si-builds/releases/download/4.0.26255.346/systeminformer-build-canary-setup.exe' }
     @{ Name = 'USBDeview';              Url = 'https://www.nirsoft.net/utils/usbdeview-x64.zip' }
